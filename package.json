@@ -1,0 +1,23 @@
+{
+  "name": "api_de_taches",
+  "version": "1.0.0",
+  "description": "API avec Express qui permet d'ajouter et lister des tâches",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Djedanoum-Josue/api_de_taches.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Djedanoum-Josue/api_de_taches/issues"
+  },
+  "homepage": "https://github.com/Djedanoum-Josue/api_de_taches#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
